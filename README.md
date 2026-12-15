@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <a href="https://arxiv.org/abs/2504.07491"><img src="figures/logo.png" height="16" width="16" style="vertical-align:middle"><b> Tech Report</b></a>  |  
+  <a href="https://arxiv.org/abs/2504.07491"><img src="figures/logo.png" height="16" width="16" style="vertical-align:middle"><b> Tech Report</a>  |  
   <a href="https://huggingface.co/collections/moonshotai/kimi-vl-a3b-67f67b6ac91d3b03d382dd85"><img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" height="16" width="16" style="vertical-align:middle"><b> HuggingFace</b>
   </a> |
   <a href="https://huggingface.co/spaces/moonshotai/Kimi-VL-A3B-Thinking/">💬<b>Chat with Latest Kimi-VL (2506)</b></a>
@@ -44,7 +44,7 @@ The model adopts an MoE language model, a native-resolution visual encoder (Moon
 
 ## 3. News
 
-- 2025.06.21: Release of Kimi-VL-A3B-Thinking-2506: [Tech Blog & Cookbook](https://huggingface.co/blog/moonshotai/kimi-vl-a3b-thinking-2506), [🤗 Hugging Face](https://huggingface.co/moonshotai/Kimi-VL-A3B-Thinking-2506)
+- 2025.06.21: Release of Kimi-VL-A3B-Thinking-2506: [Tech Blog \& Cookbook](https://huggingface.co/blog/moonshotai/kimi-vl-a3b-thinking-2506), [🤗 Hugging Face](https://huggingface.co/moonshotai/Kimi-VL-A3B-Thinking-2506)
 - 2025.04.15: [vLLM](https://github.com/vllm-project/vllm) has supported Kimi-VL deployment. See [#16387](https://github.com/vllm-project/vllm/pull/16387) for details.
 - 2025.04.14: [LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory) has supported Kimi-VL finetuning. See [#7719](https://github.com/hiyouga/LLaMA-Factory/pull/7719) for details.
 
@@ -71,7 +71,7 @@ The model adopts an MoE language model, a native-resolution visual encoder (Moon
 ### Hugging Face Demo
 
 > 🤗 We serve our model demo in Hugging Face spaces:
-> - Chat with **Kimi-VL-A3B-Thinking-2506**👀🤔🛺🎬📖🖥️ (*unifying thinking, general understanding, puzzle solving, agent, video, PDF*) model on <a href="https://huggingface.co/spaces/moonshotai/Kimi-VL-A3B-Thinking/">Chat Web</a>.
+> - Chat with **Kimi-VL-A3B-Thinking-2506**👀🧪🗺️🎬📖🖥️ (*unifying thinking, general understanding, puzzle solving, agent, video, PDF*) model on <a href="https://huggingface.co/spaces/moonshotai/Kimi-VL-A3B-Thinking/">Chat Web</a>.
 
 ## 5. Performance
 
